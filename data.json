@@ -1,6 +1,6 @@
 {
-  "updateDate": "2026/12/22",
-  "updateTime": "2026/12/22 09:18:33",
+  "updateDate": "2026/12/23",
+  "updateTime": "2026/12/23 08:57:12",
   "source": "金投网 cngold.org — 品牌金店每日金价汇总",
   "sourceUrl": "https://m.cngold.org/gold/",
   "region": "四川省",
@@ -15,10 +15,6 @@
     "description": "中国黄金投资金条基础金价（上海黄金交易所Au99.99参考价）"
   },
   "basePriceHistory": [
-    {
-      "date": "12-17",
-      "price": 724
-    },
     {
       "date": "12-18",
       "price": 730
@@ -38,142 +34,146 @@
     {
       "date": "12-22",
       "price": 706
+    },
+    {
+      "date": "12-23",
+      "price": 706
     }
   ],
   "brands": [
     {
       "name": "周大福",
       "goldPrice": 1095,
-      "prevGoldPrice": 1116,
-      "buybackPrice": 1073,
+      "prevGoldPrice": 1095,
+      "buybackPrice": 1075,
       "purity": "足金9999",
-      "priceChange": -21,
+      "priceChange": 0,
       "local": "全国·春熙路/金牛有店"
     },
     {
       "name": "爱心金店",
       "goldPrice": 1094,
-      "prevGoldPrice": 1118,
-      "buybackPrice": 1070,
+      "prevGoldPrice": 1094,
+      "buybackPrice": 1071,
       "purity": "足金999",
-      "priceChange": -24,
+      "priceChange": 0,
       "local": "成都本地·琴台路总店"
     },
     {
       "name": "周大生",
       "goldPrice": 1093,
-      "prevGoldPrice": 1117,
+      "prevGoldPrice": 1093,
       "buybackPrice": 1071,
       "purity": "足金999",
-      "priceChange": -24,
+      "priceChange": 0,
       "local": "全国·川内门店多"
-    },
-    {
-      "name": "中国黄金",
-      "goldPrice": 1093,
-      "prevGoldPrice": 1117,
-      "buybackPrice": 1072,
-      "purity": "足金9999",
-      "priceChange": -24,
-      "local": "全国·琴台路有店"
     },
     {
       "name": "周生生",
       "goldPrice": 1093,
-      "prevGoldPrice": 1119,
+      "prevGoldPrice": 1093,
       "buybackPrice": 1070,
       "purity": "足金9999",
-      "priceChange": -26,
+      "priceChange": 0,
       "local": "全国·成都商圈有店"
     },
     {
       "name": "金至尊",
       "goldPrice": 1093,
-      "prevGoldPrice": 1114,
+      "prevGoldPrice": 1093,
       "buybackPrice": 1072,
       "purity": "足金999",
-      "priceChange": -21,
+      "priceChange": 0,
       "local": "全国·成都商圈有店"
     },
     {
-      "name": "天鑫金店",
+      "name": "中国黄金",
       "goldPrice": 1092,
-      "prevGoldPrice": 1116,
-      "buybackPrice": 1069,
+      "prevGoldPrice": 1093,
+      "buybackPrice": 1072,
+      "purity": "足金9999",
+      "priceChange": -1,
+      "local": "全国·琴台路有店"
+    },
+    {
+      "name": "天鑫金店",
+      "goldPrice": 1091,
+      "prevGoldPrice": 1092,
+      "buybackPrice": 1066,
       "purity": "足金999",
-      "priceChange": -24,
+      "priceChange": -1,
       "local": "成都本地·30年老店"
     },
     {
       "name": "六福珠宝",
       "goldPrice": 1091,
-      "prevGoldPrice": 1115,
-      "buybackPrice": 1067,
+      "prevGoldPrice": 1091,
+      "buybackPrice": 1070,
       "purity": "足金999",
-      "priceChange": -24,
+      "priceChange": 0,
       "local": "全国·成都商圈有店"
     },
     {
       "name": "老凤祥",
       "goldPrice": 1090,
-      "prevGoldPrice": 1115,
-      "buybackPrice": 1067,
+      "prevGoldPrice": 1090,
+      "buybackPrice": 1065,
       "purity": "足金999",
-      "priceChange": -25,
+      "priceChange": 0,
       "local": "全国·川内门店多"
     },
     {
       "name": "周六福",
       "goldPrice": 1090,
-      "prevGoldPrice": 1111,
-      "buybackPrice": 1066,
+      "prevGoldPrice": 1090,
+      "buybackPrice": 1065,
       "purity": "足金999",
-      "priceChange": -21,
+      "priceChange": 0,
       "local": "全国·川内门店多"
     },
     {
       "name": "潮宏基",
       "goldPrice": 1089,
-      "prevGoldPrice": 1113,
-      "buybackPrice": 1065,
+      "prevGoldPrice": 1089,
+      "buybackPrice": 1064,
       "purity": "足金999",
-      "priceChange": -24,
+      "priceChange": 0,
       "local": "全国·川内门店多"
     },
     {
       "name": "蓉城金殿",
-      "goldPrice": 1089,
-      "prevGoldPrice": 1113,
-      "buybackPrice": 1069,
+      "goldPrice": 1088,
+      "prevGoldPrice": 1089,
+      "buybackPrice": 1063,
       "purity": "足金999",
-      "priceChange": -24,
+      "priceChange": -1,
       "local": "成都本地·12家直营店"
     },
     {
       "name": "谢瑞麟",
-      "goldPrice": 1088,
-      "prevGoldPrice": 1112,
-      "buybackPrice": 1065,
+      "goldPrice": 1087,
+      "prevGoldPrice": 1088,
+      "buybackPrice": 1064,
       "purity": "足金9999",
-      "priceChange": -24,
+      "priceChange": -1,
       "local": "全国·成都商圈有店"
     },
     {
       "name": "老庙黄金",
-      "goldPrice": 1087,
-      "prevGoldPrice": 1115,
-      "buybackPrice": 1062,
+      "goldPrice": 1086,
+      "prevGoldPrice": 1087,
+      "buybackPrice": 1066,
       "purity": "足金999",
-      "priceChange": -28,
+      "priceChange": -1,
       "local": "全国·成都商圈有店"
     },
     {
       "name": "梦金园",
-      "goldPrice": 1087,
-      "prevGoldPrice": 1111,
-      "buybackPrice": 1064,
+      "goldPrice": 1086,
+      "prevGoldPrice": 1087,
+      "buybackPrice": 1065,
       "purity": "足金999",
-      "priceChange": -24,
+      "priceChange": -1,
       "local": "全国·川内部分城市"
     }
   ]
